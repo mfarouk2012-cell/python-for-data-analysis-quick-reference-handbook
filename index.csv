@@ -1,0 +1,69 @@
+page,chapter,topic,file,expected stdout
+9,01,Count three different things,ch01/ex_01_01.py,2 3 9
+10,01,Test a proposed key,ch01/ex_01_02.py,"False
+True"
+11,01,Profile before you calculate,ch01/ex_01_03.py,"(3, 1) Int64
+2 1"
+13,02,Multiply matching positions,ch02/ex_02_01.py,"[3000, 3200, 4000]
+10200"
+14,02,Spot a silent outer product,ch02/ex_02_02.py,"(3, 3)
+[6, 20, 42]"
+15,02,Divide only where defined,ch02/ex_02_03.py,"[0.4, 0.0, nan]"
+17,03,Read a label or a position,ch03/ex_03_01.py,4000 6200
+18,03,Multiply after a shuffle,ch03/ex_03_02.py,"[3000, 3200]"
+19,03,Demand one row per label,ch03/ex_03_03.py,ambiguous price
+21,04,Keep leading zeros in CSV,ch04/ex_04_01.py,"001 NA
+True"
+22,04,Read the value behind a format,ch04/ex_04_02.py,"['001', '1']"
+23,04,Query a local table,ch04/ex_04_03.py,001
+25,05,Separate unknown decisions,ch05/ex_05_01.py,[0] 1
+26,05,Edit the object you intend,ch05/ex_05_02.py,"[3, 2]
+[4, 2]"
+27,05,Set a rule for ties,ch05/ex_05_03.py,"['A', 'B', 'C']"
+29,06,Normalize without losing evidence,ch06/ex_06_01.py,"2 1
+1"
+30,06,Reject ambiguous money,ch06/ex_06_02.py,"[0, 125]
+[2] [3]"
+31,06,Make incomplete totals visible,ch06/ex_06_03.py,800 True
+33,07,Keep two genuine refunds,ch07/ex_07_01.py,2 2
+34,07,Find incompatible versions,ch07/ex_07_02.py,"[1000, 1200]"
+35,07,Check the cumulative limit,ch07/ex_07_03.py,['R2']
+37,08,Find the extra thirty dollars,ch08/ex_08_01.py,"102 132
+['L1', 'L1', 'L2', 'L3']"
+38,08,Inspect unmatched keys,ch08/ex_08_02.py,['L9']
+39,08,Restore one row per line,ch08/ex_08_03.py,10200 8200
+41,09,Stack monthly files,ch09/ex_09_01.py,"['Jan', 'Feb'] 82"
+42,09,Unpivot a branch report,ch09/ex_09_02.py,"4 82
+True"
+43,09,Resolve duplicate cells,ch09/ex_09_03.py,62
+45,10,Summarize or annotate?,ch10/ex_10_01.py,"[62, 40]
+[62, 62, 40]"
+46,10,Choose a denominator,ch10/ex_10_02.py,"20.00%
+22.22%"
+47,10,Count baskets only once,ch10/ex_10_03.py,3 2
+49,11,Close a month at midnight,ch11/ex_11_01.py,"[True, False]"
+50,11,Put a refund in its month,ch11/ex_11_02.py,"[92, -10]
+82"
+51,11,Rows are not days,ch11/ex_11_03.py,12 7
+53,12,Describe a typical basket,ch12/ex_12_01.py,30.0 12.0
+54,12,Flag a point for review,ch12/ex_12_02.py,[106] 150
+55,12,Check a correlation visually,ch12/ex_12_03.py,True
+57,13,Show the base of each rate,ch13/ex_13_01.py,"[40, 0]"
+58,13,Keep an unknown month visible,ch13/ex_13_02.py,2
+59,13,Size a chart for the page,ch13/ex_13_03.py,"(1200, 600)"
+61,14,Round-trip a CSV file,ch14/ex_14_01.py,True
+62,14,Deliver three workbook tabs,ch14/ex_14_02.py,"['Summary', 'Lines', 'Exceptions']"
+63,14,Balance is only one test,ch14/ex_14_03.py,"True
+['001', '002']"
+65,15,Build the line ledger,ch15/ex_15_01.py,"[1000, 3200, 4000]
+8200"
+66,15,Explain a changed winner,ch15/ex_15_02.py,"8200 003
+8200 002"
+67,15,Write a defensible headline,ch15/ex_15_03.py,"Activity through 2026-02-28 UTC
+Jan $92.00, Feb -$10.00
+Net $82.00"
+69,16,Where did the rows go?,ch16/ex_16_01.py,70 102
+70,16,Zero or unknown?,ch16/ex_16_02.py,"C no sales
+D missing file"
+71,16,Which test should fail first?,ch16/ex_16_03.py,"10 12
+12 12"
